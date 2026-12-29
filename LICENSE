@@ -1,0 +1,56 @@
+Clean Clipboard Source Available License
+Version 1.0
+
+Copyright (c) 2026 Volodymyr Kramar. All rights reserved.
+
+1. Scope
+
+This license applies to the Clean Clipboard source code, compiled extension,
+documentation and artwork in this repository (the "Software") to the extent
+that the copyright holder owns the applicable rights. Third-party components
+remain subject to their own licenses.
+
+2. Permitted use
+
+The copyright holder grants you a non-exclusive, worldwide, royalty-free
+license for these activities.
+
+- Install and use the Software for personal or professional purposes,
+  including in the course of your work or business.
+- Inspect and audit the Software, including for security and privacy.
+- Download, build, test and modify the Software for your own private use.
+- Make the copies reasonably necessary for those activities.
+
+Keep this license and the copyright notice with your copies of the Software.
+This license places no restrictions on text that you process with the Software.
+
+3. Restrictions
+
+Except as permitted in this license, by applicable law or by the platform
+terms described below, you must obtain prior written permission from the
+copyright holder for the following activities.
+
+- Distribute, publish, sell, sublicense or make the Software or a modified
+  version available to others, whether for free or for payment.
+- Submit the Software or a modified version to an extension store or other
+  distribution service, including under a different name.
+- Incorporate the Software or a substantial part of it into another product
+  that you distribute or make available to others.
+
+No right is granted to present a modified version as an official release or
+to use the project name or artwork to imply endorsement.
+
+4. Platform terms and other rights
+
+This license does not restrict rights granted directly under GitHub's Terms
+of Service, including viewing and forking a public repository within GitHub.
+It does not limit rights that applicable law protects regardless of license
+terms. All rights not expressly granted are reserved.
+
+5. Warranty and liability
+
+To the extent permitted by applicable law, the Software is provided "as is",
+without warranties of any kind, express or implied, including warranties of
+merchantability, fitness for a particular purpose and non-infringement.
+To the extent permitted by applicable law, the copyright holder is not liable
+for damages arising from the use of, or inability to use, the Software.

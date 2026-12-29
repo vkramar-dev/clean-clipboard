@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Clean Clipboard</title>
+    <link rel="stylesheet" href="popup.css" />
+    <script defer src="popup.js"></script>
+  </head>
+  <body>
+    <header>
+      <img src="icons/48.png" width="36" height="36" alt="" />
+      <h1>Clean Clipboard</h1>
+    </header>
+    <main>
+      <section id="automatic">
+        <label class="toggle">
+          <span>Auto Clean On Copy</span>
+          <input id="clean" type="checkbox" role="switch" />
+        </label>
+        <label class="toggle">
+          <span>Show Invisible On Selection</span>
+          <input id="selectionMarks" type="checkbox" role="switch" checked />
+        </label>
+      </section>
+      <section id="box" class="summary" aria-live="polite">
+        <div id="number">–</div>
+        <div>
+          <b id="summary"></b>
+          <p id="detail"></p>
+        </div>
+        <div id="codes"></div>
+      </section>
+      <p id="preserved" hidden></p>
+      <details id="settings">
+        <summary><span>Cleanup rules</span><small id="scope"></small></summary>
+        <div class="rules">
+          <label
+            ><input type="checkbox" id="spaces" /><span>Replace unusual spaces</span
+            ><output id="s"></output
+          ></label>
+          <label
+            ><input type="checkbox" id="hidden" /><span>Remove hidden breaks</span
+            ><output id="h"></output
+          ></label>
+          <label
+            ><input type="checkbox" id="controls" /><span>Remove control characters</span
+            ><output id="c"></output
+          ></label>
+          <label>
+            <input type="checkbox" id="deep" aria-describedby="deepHint" />
+            <span
+              ><span>Deep Clean</span
+              ><small id="deepHint">Dashes, quotes, ellipses · CRLF → LF</small></span
+            >
+            <output id="d"></output>
+          </label>
+        </div>
+      </details>
+      <details id="inspector">
+        <summary>
+          <span>Check text manually</span><small id="manualCount" aria-live="polite"></small>
+        </summary>
+        <div class="topline">
+          <button id="showMarks" aria-pressed="false" aria-controls="preview" disabled>
+            <span aria-hidden="true">¶</span> Show invisible characters
+          </button>
+          <button id="example">Try a sample</button>
+        </div>
+        <textarea
+          id="input"
+          aria-label="Paste your text"
+          placeholder="Paste text from any site here."
+          spellcheck="false"
+          autocomplete="off"
+          autocorrect="off"
+        ></textarea>
+        <div id="preview" role="region" aria-label="Text preview" tabindex="0" hidden></div>
+        <p id="points" aria-live="polite"></p>
+        <div class="buttons">
+          <button id="clear">Clear</button><button id="copy">Copy cleaned text</button>
+        </div>
+      </details>
+      <p role="status" id="status"></p>
+    </main>
+    <footer>
+      <svg
+        aria-hidden="true"
+        width="14"
+        height="15"
+        viewBox="0 0 16 17"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.5"
+      >
+        <rect x="3" y="7" width="10" height="8" rx="2" />
+        <path d="M5 7V5a3 3 0 016 0v2" />
+      </svg>
+      <span>Processed locally · No text history</span>
+    </footer>
+  </body>
+</html>
