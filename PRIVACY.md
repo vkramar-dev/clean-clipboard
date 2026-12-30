@@ -11,3 +11,12 @@ On chatgpt.com, a page-context script shares rule settings, numerical counts and
 The inspector uses the text from your paste event to preserve the original line endings while the field is unchanged. Clearing the field or closing the popup discards the text. Collapsing the inspector keeps the input available in the open popup. Clicking its copy button writes the result to the operating system clipboard. Applications and clipboard history features on your device may retain that text independently.
 
 The extension stores the display preference, mode and cleanup rules in local extension storage. Removing the extension removes its settings. You can pause automatic cleanup from the popup and restrict site access through your browser's extension controls.
+
+## Chrome Web Store Limited Use
+
+Clean Clipboard complies with the Chrome Web Store User Data
+Policy, including its Limited Use requirements.
+
+All user data is processed locally and exclusively for the
+extension's stated functionality. No user data is sold or
+used for advertising, profiling or creditworthiness assessment.
